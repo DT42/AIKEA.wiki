@@ -26,6 +26,8 @@
 
 # Create Image from SD Card
 
+Note: The SD card size for creating image is 8 GB.
+
 ```
 $ sudo dd if=/dev/sdc bs=4M conv=fsync status=progress | zip -9 > /media/debug/2bfe335b-b9b8-411e-ae98-513c90ea3cb5/2020-01-16-raspbian-buster-aikea.zip
 ```
