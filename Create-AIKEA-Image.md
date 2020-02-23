@@ -34,6 +34,8 @@ $ sudo dd if=/dev/sdc bs=4M conv=fsync status=progress | zip -9 > /media/debug/2
 
 # Verify Image by Creating AIKEA SD Card
 
+Note: The SD card size for writing image is >= 8 GB.
+
 ```
 $ unzip -p /media/debug/2bfe335b-b9b8-411e-ae98-513c90ea3cb5/2020-01-16-raspbian-buster-aikea.zip | sudo dd of=/dev/sdc bs=4M conv=fsync status=progress
 ```
