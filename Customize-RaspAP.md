@@ -17,8 +17,8 @@ Essential SW Components
 
 |Process|Description|
 |--|--|
-|hostapd|Make RPi to be hotspot.|
-|lighttpd|webserver|
+|hostapd|Make RPi to be a hotspot (WiFi AP).|
+|lighttpd|Webserver|
 
 index.php
 
