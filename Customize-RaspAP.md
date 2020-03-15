@@ -1,9 +1,21 @@
 # Introduction
 
+**This page is for the developers who are interested in modifying the installed RaspAP.**
+
 AIKEA uses [RaspAP](https://github.com/DT42/raspap-webgui) to provide network configuration management and add customized features including:
 
 * Telegram client configuration for setting Telegram token.
 * AIKEA pipeline configuration for adjusting sensitivity of home intruder detection.
+
+# Installation
+
+In AIKEA project, we install RaspAP by the steps:
+
+```
+$ git clone https://github.com/DT42/raspap-webgui.git
+$ cd raspap-webgui/installers
+$ ./raspbian.sh -y -o 0 -r bafu/raspap-webgui -b aikea
+```
 
 # Customizations
 
