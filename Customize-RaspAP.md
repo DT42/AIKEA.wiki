@@ -1,6 +1,6 @@
 # Introduction
 
-AIKEA uses [RaspAP](https://github.com/DT42/raspap-webgui) form network configuration management and add customized features including:
+AIKEA uses [RaspAP](https://github.com/DT42/raspap-webgui) to provide network configuration management and add customized features including:
 
 * Telegram client configuration for setting Telegram token.
 * AIKEA pipeline configuration for adjusting sensitivity of home intruder detection.
