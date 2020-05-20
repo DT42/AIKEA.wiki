@@ -3,6 +3,7 @@
 
 
 **Modify pipeline config**  
+  
 In order to access the intermediate output, make sure the output_type is specified in your pipeline config. Take the following pipeline config for example:  
 ```
 "pipeline_def": [{                                                          
@@ -35,9 +36,11 @@ In order to access the intermediate output, make sure the output_type is specifi
         }                                                                       
 ```
 The result of FrameReader cannot be accessed but ClassifierMobileNet and PatchImageProcessor. This design is to avoid consuming too much memories.  
+
 **How to access output**
+
 * Reference MR  
-In your launcher, you can access the component output by its name:
+In your launcher, you can access the component output by its name:  
 `print(pipeline.pipeline["classifier"]["output"])`  
 This will print out the output of the component named as classifier.
 
