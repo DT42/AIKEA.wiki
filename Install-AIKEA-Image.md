@@ -26,3 +26,4 @@ $ sudo sync
     1. Run `raspi-config`
     1. Choose `7 Advanced Options` -> `A1 Expand Filesystem ...`
     1. Reboot
+    1. If you can not see the desktop UI after rebooting, mount the SD card, remove `quiet` from `boot/cmdline.txt`, and reboot again
