@@ -11,4 +11,11 @@ $ unzip -p /media/debug/2bfe335b-b9b8-411e-ae98-513c90ea3cb5/2020-01-16-raspbian
 $ sudo sync
 ```
 
+# Boot and Setup AIKEA
+
+1. Follow the AIKEA User Guide and connect AIKEA to your WiFi AP.
+2. You do not need to reboot AIKEA after connecting to your WiFi AP.
+
 # Personalize AIKEA Software System
+
+1. SSH log in.
