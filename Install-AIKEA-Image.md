@@ -16,6 +16,8 @@ $ sudo sync
 1. Follow the AIKEA User Guide and connect AIKEA to your WiFi AP.
 2. You do not need to reboot AIKEA after connecting to your WiFi AP.
 
-# Personalize AIKEA Software System
+# Personalize AIKEA
 
 1. SSH login with the new local IP allocated by your WiFi AP.
+1. Add more WiFi APs
+    1. Edit `/etc/wpa_supplicant.conf`
