@@ -18,4 +18,4 @@ $ sudo sync
 
 # Personalize AIKEA Software System
 
-1. SSH log in.
+1. SSH login with the new local IP allocated by your WiFi AP.
