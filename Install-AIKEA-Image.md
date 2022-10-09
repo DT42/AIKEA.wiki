@@ -3,6 +3,7 @@
 1. Set up the AIKEA HW kit
 1. Prepare a SD card >= 8 GB
 1. Get the latest AIKEA product image
+1. AIKEA User Guide
 
 # Create AIKEA SD Card
 
