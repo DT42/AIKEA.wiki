@@ -21,3 +21,7 @@ $ sudo sync
 1. SSH login with the new local IP allocated by your WiFi AP.
 1. Add more WiFi APs
     1. Edit `/etc/wpa_supplicant.conf`
+1. Extend root filesystem size if your SD card is > 8 GB
+    1. Run `raspi-config`
+    1. Choose `7 Advanced Options` -> `A1 Expand Filesystem ...`
+    1. Reboot
