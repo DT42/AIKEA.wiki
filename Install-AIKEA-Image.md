@@ -1,0 +1,14 @@
+# Preparation
+
+1. Set up the AIKEA HW kit
+1. Prepare a SD card >= 8 GB
+1. Get the latest AIKEA product image
+
+# Create AIKEA SD Card
+
+```
+$ unzip -p /media/debug/2bfe335b-b9b8-411e-ae98-513c90ea3cb5/2020-01-16-raspbian-buster-aikea.zip | sudo dd of=/dev/sdc bs=4M conv=fsync status=progress
+$ sudo sync
+```
+
+# Personalize AIKEA Software System
